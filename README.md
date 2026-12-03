@@ -11,6 +11,7 @@ A modern Android task management app built with Material 3 expressive UI.
 - Smooth, clean UI
 - Task Management
 - Modern Design
+- All new AI agent 
 - And many more...
 
 ## 📸 Screenshots
